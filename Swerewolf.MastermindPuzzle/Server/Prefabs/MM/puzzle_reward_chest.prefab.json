@@ -1,0 +1,160 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Rock_Sandstone_White_Brick_Smooth"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "*Furniture_Temple_Wind_Chest_Small_State_Definitions_CloseWindow",
+      "components": {
+        "Components": {
+          "PlacedByInteraction": {
+            "WhoPlacedUuid": {
+              "$binary": "O3jodBFnR3CaSMHpMJjFxA==",
+              "$type": "04"
+            }
+          },
+          "ItemContainerBlock": {
+            "ItemContainer": {
+              "Capacity": 18,
+              "Items": {
+                "0": {
+                  "Id": "Deco_Treasure",
+                  "Quantity": 3,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "2": {
+                  "Id": "Ore_Gold",
+                  "Quantity": 4,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "6": {
+                  "Id": "Ore_Gold",
+                  "Quantity": 1,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "4": {
+                  "Id": "Rock_Gem_Zephyr",
+                  "Quantity": 1,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "14": {
+                  "Id": "Deco_Treasure",
+                  "Quantity": 6,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "12": {
+                  "Id": "Ore_Gold",
+                  "Quantity": 2,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "8": {
+                  "Id": "Ore_Silver",
+                  "Quantity": 2,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "9": {
+                  "Id": "Ore_Silver",
+                  "Quantity": 1,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "10": {
+                  "Id": "Deco_Treasure",
+                  "Quantity": 7,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "3": {
+                  "Id": "Deco_Treasure",
+                  "Quantity": 5,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "7": {
+                  "Id": "Deco_Treasure",
+                  "Quantity": 3,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "16": {
+                  "Id": "Ore_Silver",
+                  "Quantity": 3,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "17": {
+                  "Id": "Deco_Treasure",
+                  "Quantity": 2,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                }
+              }
+            },
+            "Capacity": 18
+          }
+        }
+      },
+      "rotation": 2
+    }
+  ],
+  "fluids": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Rock_Sandstone_White_Brick_Smooth"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Furniture_Feran_Chest_Small",
+      "components": {
+        "Components": {
+          "ItemContainerBlock": {
+            "ItemContainer": {
+              "Capacity": 18,
+              "Items": {
+                "0": {
+                  "Id": "Rock_Crystal_Blue_Small",
+                  "Quantity": 40,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "2": {
+                  "Id": "Rock_Crystal_Purple_Small",
+                  "Quantity": 40,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "4": {
+                  "Id": "Rock_Crystal_White_Small",
+                  "Quantity": 40,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "1": {
+                  "Id": "Rock_Crystal_Green_Small",
+                  "Quantity": 40,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "3": {
+                  "Id": "Rock_Crystal_Red_Small",
+                  "Quantity": 40,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                },
+                "5": {
+                  "Id": "Rock_Crystal_Yellow_Small",
+                  "Quantity": 40,
+                  "Durability": 0.0,
+                  "MaxDurability": 0.0,
+                  "Quality": 0,
+                  "OverrideDroppedItemAnimation": false
+                }
+              }
+            },
+            "Capacity": 18
+          }
+        }
+      },
+      "rotation": 2
+    }
+  ],
+  "fluids": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    }
+  ]
+}

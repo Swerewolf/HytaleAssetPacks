@@ -1,0 +1,189 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Rock_Crystal_Purple_Block"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Empty"
+    }
+  ],
+  "fluids": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 0.5,
+            "Y": 1.5,
+            "Z": 0.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Sphere",
+            "Center": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Radius": 0.5
+          },
+          "Effects": [
+            {
+              "Type": "PlaySound",
+              "Event": "VOLUME_CREATE",
+              "Interval": 0.0,
+              "Delay": 0.25,
+              "Entry": 1,
+              "SoundEvent": "SFX_Crystal_Land",
+              "Volume": 1.0,
+              "Pitch": 1.0,
+              "Location": "VolumeCenter",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "VOLUME_CREATE",
+              "Interval": 0.0,
+              "Delay": 0.25,
+              "Entry": 1,
+              "PrefabList": "",
+              "Prefab": "MM/key_block_black",
+              "Position": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Origin": "VolumeOrigin",
+              "ShowParticles": false
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "VOLUME_CREATE",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Operation": "Increment",
+              "TagKey": "blackKey",
+              "TagValue": "-1",
+              "MatchKey": "blackKey",
+              "MatchValue": "",
+              "Radius": 50.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "VOLUME_CREATE",
+              "Interval": 0.0,
+              "Delay": 0.25,
+              "Entry": 2,
+              "SoundEvent": "SFX_Crystal_Land",
+              "Volume": 1.0,
+              "Pitch": 1.0,
+              "Location": "VolumeCenter",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "VOLUME_CREATE",
+              "Interval": 0.0,
+              "Delay": 0.25,
+              "Entry": 2,
+              "PrefabList": "",
+              "Prefab": "MM/key_block_white",
+              "Position": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Origin": "VolumeOrigin",
+              "ShowParticles": false
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "TagCondition",
+              "Event": "VOLUME_CREATE",
+              "Entry": 1,
+              "Source": "Radius",
+              "TagKey": "blackKey",
+              "TagValue": "1",
+              "Comparison": "AtLeast",
+              "Inverted": false,
+              "MatchKey": "blackKey",
+              "MatchValue": "",
+              "Radius": 50.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "TagCondition",
+              "Event": "VOLUME_CREATE",
+              "Entry": 2,
+              "Source": "Radius",
+              "TagKey": "blackKey",
+              "TagValue": "0",
+              "Comparison": "Exactly",
+              "Inverted": false,
+              "MatchKey": "blackKey",
+              "MatchValue": "",
+              "Radius": 50.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "TagCondition",
+              "Event": "VOLUME_CREATE",
+              "Entry": 2,
+              "Source": "Radius",
+              "TagKey": "whiteKey",
+              "TagValue": "1",
+              "Comparison": "AtLeast",
+              "Inverted": false,
+              "MatchKey": "whiteKey",
+              "MatchValue": "",
+              "Radius": 50.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "KeepLoaded": false,
+          "PrefabIndex": 0,
+          "Name": "key_setter_black"
+        }
+      }
+    }
+  ]
+}

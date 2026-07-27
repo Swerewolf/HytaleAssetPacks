@@ -1,0 +1,21 @@
+{
+  "Group": "Swerewolf",
+  "Name": "MastermindPuzzle",
+  "Version": "1.0.0",
+  "Description": "A Prefab based on the board game Mastermind",
+  "Authors": [
+    {
+      "Name": "Swerewolf",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": ">=0.6.0-pre <0.7.0",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
